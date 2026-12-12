@@ -1,0 +1,20 @@
+{
+  "skills": {
+    "apple-design": {
+      "computedHash": "163ba8b42c7d9d5ccb08674266d4727c9ec610b9d876c906b1f29ce5e0d933da",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "frost-sequence-camera-orbit": {
+      "computedHash": "20f8e733a86f322258977c1a5d5a589cb8fa64634d067a1c69288fdd4ad9d7ea",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "impeccable": {
+      "computedHash": "aa961604eb0ff06cbb77a9effcd76ef034f8504ef668a340",
+      "source": "pbakaus/impeccable",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
